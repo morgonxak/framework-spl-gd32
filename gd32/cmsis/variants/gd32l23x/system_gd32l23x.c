@@ -45,7 +45,7 @@
 /* select a system clock by uncommenting the following line */
 //#define __SYSTEM_CLOCK_8M_HXTAL              (__HXTAL)
 //#define __SYSTEM_CLOCK_16M_IRC16M            (__IRC16M)
-#define __SYSTEM_CLOCK_64M_PLL_HXTAL         (uint32_t)(64000000)
+// #define __SYSTEM_CLOCK_64M_PLL_HXTAL         (uint32_t)(64000000)
 //#define __SYSTEM_CLOCK_64M_PLL_IRC16M        (uint32_t)(64000000)
 
 #define SEL_IRC16M      0x00
