@@ -1,0 +1,7 @@
+{
+    "description": "Standard Peripheral Library for GD32 MCUs",
+    "name": "framework-spl-gd32",
+    "system": "all",
+    "url": "http://www.gd32mcu.com/en/download/",
+    "version": "3.10000.0"
+}
